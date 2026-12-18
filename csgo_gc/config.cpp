@@ -3,7 +3,7 @@
 #include "keyvalue.h"
 #include "random.h"
 
-constexpr const char *ConfigFilePath = "csgo_gc/config.txt";
+constexpr const char *ConfigFilePath = "csgo_gc/config.vt";
 
 const GCConfig &GetConfig()
 {
